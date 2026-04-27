@@ -1,0 +1,11 @@
+node_modules/ 
+.env 
+desktop.ini 
+dist/ 
+build/ 
+node_modules/ 
+.env 
+.npm-cache/ 
+frontend-project/.npm-cache/ 
+backend-project/node_modules/ 
+frontend-project/node_modules/ 
